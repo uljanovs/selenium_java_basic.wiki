@@ -1,0 +1,9 @@
+# Clone Project:
+# Import settings:
+# In IDEA check in project structure, that:
+## Project has Project SDK: 1.8 with java level 8 and output folder out
+## Modules has "new_project" with "src" folder selected as "Sources"
+## Libraries has all the jars from "lib" folder:
+### hamcrest-core-1.3
+### junit-4.12
+### selenium-server-standalone-3.4.0
