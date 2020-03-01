@@ -15,6 +15,11 @@
 ## Project has Project SDK: 1.8 with java level 8 and output folder out
 ![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/11.png)
 ## Modules has "new_project" with "src" folder selected as "Sources"
+![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/12.png)
+![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/13.png)
+![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/14.png)
+![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/15.png)
+![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/16.png)
 ## Libraries has all the jars from "lib" folder:
 ### hamcrest-core-1.3
 ### junit-4.12
