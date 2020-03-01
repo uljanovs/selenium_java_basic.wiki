@@ -1,4 +1,5 @@
 # Clone Project:
+
 # Import settings:
 # In IDEA check in project structure, that:
 ## Project has Project SDK: 1.8 with java level 8 and output folder out
