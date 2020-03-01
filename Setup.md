@@ -7,6 +7,9 @@
 ![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/5.png)
 ![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/6.png)
 ![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/7.png)
+![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/8.png)
+![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/9.png)
+
 # In IDEA check in project structure, that:
 ## Project has Project SDK: 1.8 with java level 8 and output folder out
 ## Modules has "new_project" with "src" folder selected as "Sources"
