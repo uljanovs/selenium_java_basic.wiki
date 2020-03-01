@@ -11,6 +11,7 @@
 ![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/9.png)
 
 # In IDEA check in project structure, that:
+![](https://github.com/uljanovs/selenium_java_basic/blob/master/img/setup/10.png)
 ## Project has Project SDK: 1.8 with java level 8 and output folder out
 ## Modules has "new_project" with "src" folder selected as "Sources"
 ## Libraries has all the jars from "lib" folder:
